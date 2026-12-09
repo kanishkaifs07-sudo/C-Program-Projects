@@ -1,0 +1,35 @@
+#include <stdio.h>
+
+int main()
+{   printf("Enter Password:");
+    int user_pass,password;
+    scanf("%d",&user_pass);
+    password=2007;
+    if(user_pass==password){
+    int n1,n2,choice,result;
+    printf("Enter n1:");
+    scanf("%d",&n1);
+    printf("Enter n2:");
+    scanf("%d",&n2);
+    printf("Performed operations:\nPress 1 for Addition\nPress 2 for Subraction\nPress 3 for Multiplication\nPress 4 for Division\n");
+    printf("Enter your choice:");
+    scanf("%d",&choice);
+    if (choice==1)
+    {result=n1+n2;
+    printf("Addition result:%d",result);}
+    else if(choice==2)
+    {result=n1-n2;
+    printf("Subtraction result:%d",result);}
+    else if(choice==3)
+    {result=n1*n2;
+    printf("Multiplication result:%d",result);}
+    else if(choice==4)
+    {result=n1/n2;
+    printf("Division result:%d",result);}
+    else
+    printf("Invalid choice");}
+    else
+    { printf("Password Wrong try again");}
+    
+    return 0;
+}

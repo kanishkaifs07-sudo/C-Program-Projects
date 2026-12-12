@@ -1,0 +1,26 @@
+#include<stdio.h>
+
+int main(){
+    char ch;
+    scanf("%c",&ch);
+
+    int ascii = (int)ch;
+
+    if(ascii >= 65 && ascii <= 90)
+    {
+        ascii = ascii + 32;
+        ch = (char)ascii;
+        printf("Lower case:%c",ch);
+    }
+    else if(ascii >= 97 && ascii <= 122)
+    {
+        ascii = ascii - 32;
+        ch = (char)ascii;
+        printf("Upper case:%c",ch);
+    }
+    else{
+        printf("Invalid input");
+    }
+
+    return 0;
+}

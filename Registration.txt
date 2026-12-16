@@ -1,0 +1,44 @@
+
+#include <stdio.h>
+
+int main()
+{
+	printf("Enter Total Number of Students:\n");
+	int count;
+	scanf("%d", &count);
+
+	int arr[count];
+
+	for(int i=0; i<count; i++)
+	{
+		printf("Enter roll number: ");
+		scanf("%d", &arr[i]);
+	}
+
+	printf("Enter register Number to search:\n");
+
+	int target, flag=0;
+	scanf("%d", &target);
+
+	for(int i=0; i<count; i++)
+	{
+		if(target == arr[i])
+		{
+			flag=1;
+			break;
+		}
+	}
+
+	if(flag==1)
+	{
+		printf("Already registered\n");
+	}
+	else
+	{
+		printf("Not registered\n");
+		printf("Press 1 for register\n");
+		printf("Press 2 for exit\n");
+	}
+
+	return 0;
+}

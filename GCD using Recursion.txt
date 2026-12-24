@@ -1,0 +1,22 @@
+
+
+#include <stdio.h>
+void gcd(int n1,int n2,int i,int res){
+    if(i==n2){
+        printf("%d",res);
+        return;
+    }
+    if(n1%i==0 && n2%i==0){
+        res=i;
+        
+    }
+    
+    i++;
+    gcd(n1,n2,i,res);
+}
+
+void main()
+{
+    int n1=5,n2=10,i=1,res=0;
+    gcd(n1,n2,i,res);
+}
